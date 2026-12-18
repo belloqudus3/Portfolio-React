@@ -24,8 +24,8 @@ const Hero = () => {
             <span className="bg-transparent border border-muted px-3 py-1 rounded-2xl">Typescript</span>
           </div>
         <div className="flex flex-col md:flex-row items-center  max-w-full md:gap-x-4">
-          <a href="#projects" className="  px-3 py-4  bg-cyan text-white text-center text-md rounded-lg mt-10 md:mb-10   md:mt-10  hover:bg-cyan-500 transition duration-300 ">Explore my works</a>
-          <a href="#contact" className="  bg-transparent text-center text-md border-1 border-muted rounded-2xl text-white px-3 py-4 rounded-lg mt-5 mb-10  md:mt-10 hover:bg-cyan-500 transition duration-300 ">Get in Touch</a>
+          <a href="#projects" className="  px-3 py-4  bg-cyan text-white text-center text-md rounded-lg mt-10 md:mb-10   md:mt-10  hover:bg-cyan-500 active:bg-cyan-500 transition duration-300 ">Explore my works</a>
+          <a href="#contact" className="  bg-transparent text-center text-md border-1 border-muted rounded-2xl text-white px-3 py-4 rounded-lg mt-5 mb-10  md:mt-10 hover:bg-cyan-500 active:bg-cyan-500 transition duration-300 ">Get in Touch</a>
         </div>
 
 

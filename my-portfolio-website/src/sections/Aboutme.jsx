@@ -7,7 +7,7 @@ const Aboutme = () => {
         <div className="flex lg:flex-row flex-col mt-8 gap-x-10">
             <div className='relative overflow-hidden min-w-[250px] max-h-[300px] md:min-w-[150px] md:max-h-[500px] object-cover rounded-full group lg:max-w-1/2 md:max-w-full'>
                 <img src="images/aboutme.jpg" alt="aboutme image" />
-                <span className="absolute inset-0 bg-black opacity-0 transition-opacity duration-400 group-hover:opacity-50"></span>
+                <span className="absolute inset-0 bg-black active:opacity-50 opacity-0 transition-opacity duration-400 group-hover:opacity-50"></span>
                 
             </div>
             <div className="flex flex-col gap-y-4 mt-16 text-sm md:text-lg max-w-full lg:max-w-1/2 ">

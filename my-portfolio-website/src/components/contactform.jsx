@@ -83,7 +83,7 @@ const contactform = () => {
         className= " text-black bg-white lg:w-[400px] w-[300px] h-[200px]  my-4 py-2 px-4 border  rounded-md placeholder: text-gray-500 placeholder:text-sm md:placeholder:text-lg"
         required
         />
-        <button type="submit" className= "px-3 py-3  bg-cyan text-white text-center text-md rounded-lg mt-5 md:mb-5   md:mt-5  hover:bg-cyan-500 transition duration-300">Send Message</button>
+        <button type="submit" className= "px-3 py-3  bg-cyan text-white text-center text-md rounded-lg mt-5 md:mb-5   md:mt-5  active:bg-cyan-500 md:hover:bg-cyan-500 transition duration-300">Send Message</button>
         <p className="text-cyan text-sm md:text-lg">{message}</p>
 
     </form>
