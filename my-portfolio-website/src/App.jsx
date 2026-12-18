@@ -1,10 +1,10 @@
-import PortfolioHeader from "./components/header.jsx"
+import Page from "./Page.jsx"
 
 function App() {
 
   return (
     <>
-      <PortfolioHeader/>
+      <Page/>
 
   
     </>
