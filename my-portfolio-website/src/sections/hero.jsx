@@ -3,7 +3,7 @@ import React from 'react'
 
 const Hero = () => {
   return (
-    <section className=" min-h-[50vh] bg-[url('images/mobilehero.webp')] md:bg-[url('images/hero.jpg')] md:py-20 px-10
+    <section className=" min-h-[50vh] bg-[url('/images/mobilehero.webp')] md:bg-[url('/images/hero.jpg')] md:py-20 px-10
      bg-cover bg-center bg-no-repeat  border-b  rounded-b-3xl" id="home"
      style={{
        
@@ -11,7 +11,7 @@ const Hero = () => {
      }}>
        
           <div className="flex flex-row gap-x-2">
-            <h1 className="text-md text-cyan mt-8 md:text-2xl font-PlusJakartaSans font-bold md:mb-6"><span className="inline-block w-10 h-[2px] bg-cyan align-middle mr-2"></span> SOFTWARE ENGINEER<span className="text-muted"> (Full-Stack)</span></h1>
+            <h1 className="text-sm text-cyan mt-8 md:text-2xl font-PlusJakartaSans font-bold md:mb-6"><span className="inline-block w-8 h-[2px] bg-cyan align-middle mr-1"></span> SOFTWARE ENGINEER<span className="text-muted"> (Full-Stack)</span></h1>
           </div>
           <div className="flex  text-white flex-col gap-y-2">
               <h1 className="text-2xl font-extrabold mt-10 md:text-6xl font-PlusJakartaSans font-extrabold  md:mb-4 mt-8">Hi, I'm  Bello Qudus</h1>
