@@ -16,7 +16,7 @@ const Project = () => {
 
                         </div>
                         <div className="absolute bottom-8 left-8 ">
-                          <a href="https://github.com/belloqudus3" className="  group-active:opacity-0 opacity-100 transition-opacity duration-300 group-hover:opacity-100 bg-cyan text-white px-4 py-3 rounded-lg ">View Project</a>
+                          <a href="https://github.com/belloqudus3" className="  group-active:opacity-0 opacity-100 md:opacity-0  md:transition-opacity duration-300 group-hover:opacity-100 bg-cyan text-white px-4 py-3 rounded-lg ">View Project</a>
                         </div>
                 </div>
                   <div className="mt-8 font-PlusJakartaSans">
@@ -32,7 +32,7 @@ const Project = () => {
 
                         </div>
                         <div className="absolute bottom-8 left-8 ">
-                          <a href="https://github.com/belloqudus3" className=" opacity-100 group-active:opacity-0 transition-opacity duration-500 group-hover:opacity-100 bg-cyan text-white px-4 py-3 rounded-lg ">View Project</a>
+                          <a href="https://github.com/belloqudus3" className=" group-active:opacity-0 opacity-100 md:opacity-0  md:transition-opacity duration-300 group-hover:opacity-100 bg-cyan text-white px-4 py-3 rounded-lg  ">View Project</a>
                         </div>
                 </div>
                   <div className="mt-8 font-PlusJakartaSans">
